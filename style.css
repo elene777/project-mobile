@@ -1,0 +1,39 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    padding: 30px;
+}
+.meniu{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    padding:0;
+}
+.meniu li{
+    background-color: antiquewhite;
+    padding: 10px 10px;
+}
+.meore{
+    flex: 1;
+    background-color: darkred;
+    padding: 30px;
+    text-align: center;
+}
+
+@media(max-width:790px){
+    body{
+        background-color: blanchedalmond;
+    }
+    .meniu{
+        flex-direction: column;
+    }
+    .meore{
+        color: white;
+    }
+    .meniu li{
+        background-color: brown;
+        color: white;
+    }
+}
